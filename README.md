@@ -1,6 +1,0 @@
-PS C:\Users\PC\Desktop\hw01-hello> node hello.js
-Hello!
-My name is ...
-By the end of the year I want to build ...
-PS C:\Users\PC\Desktop\hw01-hello> 
-
